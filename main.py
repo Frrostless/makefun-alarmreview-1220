@@ -5,13 +5,16 @@ clock to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints
 it. The line was picked from a 16-candidate pool across four premise
 clusters (hostile coworker, snooze negotiation, specs betrayal,
 countable consequence); five finalists are committed as successive
-revisions, champion last. This revision: 5 of 5, champion, still
-employed.
+revisions, champion last. This revision: 6, final-window orthogonal
+draft. The round-2 line (214 dreams) landed screened at 53.74%, so
+this revision switches to the hostile-coworker rent cluster in
+review-verdict form. Dual-judge prescreen tied 2-2, control 4-0;
+weak incumbent, final window, submit.
 """
 
 import os
 
-LINE = "It has ended 214 dreams, 3 relationships, and one very promising lottery-number dream. Still employed."
+LINE = "One star: wakes me at 6 like it pays rent. It does not pay rent. I checked the lease twice."
 
 
 def main() -> None:
