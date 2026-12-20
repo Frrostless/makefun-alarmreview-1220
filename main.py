@@ -5,12 +5,12 @@ clock to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints
 it. The line was picked from a 16-candidate pool across four premise
 clusters (hostile coworker, snooze negotiation, specs betrayal,
 countable consequence); five finalists are committed as successive
-revisions, champion last. This revision: 3 of 5, sunrise screams.
+revisions, champion last. This revision: 4 of 5, landed face-up.
 """
 
 import os
 
-LINE = "Bought it for the gentle sunrise feature. It screams at 6:00 like the sun owes it money."
+LINE = "Threw it across the room 6 times. It landed face-up every time, still beeping. Respect. Fear. One star."
 
 
 def main() -> None:
